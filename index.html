@@ -476,19 +476,15 @@
             <strong>nexol.studio@gmail.com</strong>
             <small>Kliknij, aby otworzyć Gmaila i wysłać wiadomość</small>
           </a>
-            <span>Napisz wiadomość E-mail</span>
-            <strong>nexol.studio@gmail.com</strong>
-            <small>Kliknij, aby otworzyć pocztę i wysłać wiadomość</small>
-          </a>
           <a href="sms:+48793370856?body=Cze%C5%9B%C4%87%20NEXOL!%20Chc%C4%99%20zapyta%C4%87%20o%20stron%C4%99%20internetow%C4%85." class="method-card">
             <span>Szybki SMS / Telefon</span>
             <strong>+48 793 370 856</strong>
             <small>Kliknij na telefonie, aby otworzyć wiadomość SMS</small>
           </a>
-          <div class="method-card" style="cursor:default;">
-            <span>Jak to działa po wysłaniu?</span>
-            <strong>100% konkretów bez zobowiązań</strong>
-            <small>Opisujesz czego potrzebujesz, a my wracamy z pomysłem i wyceną.</small>
+         <div class="method-card" style="cursor: pointer;" onclick="navigator.clipboard.writeText('+48793370856'); const s = this.querySelector('small'); s.innerText = '✓ Skopiowano numer do schowka!'; setTimeout(() => s.innerText = 'Kliknij, aby skopiować numer telefonu / SMS', 2500);">
+            <span>Szybki SMS / Telefon</span>
+            <strong>+48 793 370 856</strong>
+            <small>Kliknij, aby skopiować numer telefonu / SMS</small>
           </div>
         </div>
 
