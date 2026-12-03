@@ -445,69 +445,65 @@
     </div>
   </section>
 
- <section id="kontakt" class="section">
-      <div class="container">
-        <div class="section-header" style="text-align: center; margin-bottom: 48px;">
-          <span style="color: #38bdf8; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;">KONTAKT I ZAMÓWIENIA</span>
-          <h2 style="font-size: 36px; margin: 12px 0;">Porozmawiajmy o Twojej stronie</h2>
-          <p style="color: #94a3b8;">Wypełnij krótki formularz — powiadomienie trafi bezpośrednio do nas.</p>
-        </div>
+  <section id="kontakt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Kontakt i zamówienia</span>
+        <h2>Porozmawiajmy o Twojej stronie</h2>
+        <p>Wypełnij krótki formularz — powiadomienie trafi bezpośrednio do nas.</p>
+      </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; align-items: start; max-width: 1000px; margin: 0 auto;">
-          
-          <!-- LEWA KOLUMNA: 3 KAFELKI -->
-          <div style="display: flex; flex-direction: column; gap: 16px;">
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nexol.studio@gmail.com&su=Zapytanie%20o%20stron%C4%99%20-%20NEXOL" target="_blank" rel="noopener noreferrer" class="method-card" style="color: inherit; text-decoration: none;">
-              <span>Napisz wiadomość E-mail</span>
-              <strong>nexol.studio@gmail.com</strong>
-              <small>Kliknij, aby otworzyć Gmaila i wysłać wiadomość</small>
-            </a>
+      <div class="contact-wrap reveal">
+        <div class="contact-methods">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nexol.studio@gmail.com&su=Zapytanie%20o%20stron%C4%99%20-%20NEXOL" target="_blank" rel="noopener noreferrer" class="method-card">
+            <span>Napisz wiadomość E-mail</span>
+            <strong>nexol.studio@gmail.com</strong>
+            <small>Kliknij, aby otworzyć Gmaila i wysłać wiadomość</small>
+          </a>
 
-            <div class="method-card" style="cursor: pointer;" onclick="navigator.clipboard.writeText('+48793370856'); const s = this.querySelector('small'); s.innerText = '✓ Skopiowano numer do schowka!'; setTimeout(() => s.innerText = 'Kliknij, aby skopiować numer telefonu / SMS', 2500);">
-              <span>Szybki SMS / Telefon</span>
-              <strong>+48 793 370 856</strong>
-              <small>Kliknij, aby skopiować numer telefonu / SMS</small>
-            </div>
-
-            <div class="method-card">
-              <span>Jak to działa po wysłaniu?</span>
-              <strong>100% konkretów bez zobowiązań</strong>
-              <small>Opisujesz czego potrzebujesz, a my wracamy z pomysłem i wyceną</small>
-            </div>
+          <div class="method-card" style="cursor: pointer;" onclick="navigator.clipboard.writeText('+48793370856'); const s = this.querySelector('small'); s.innerText = '✓ Skopiowano numer do schowka!'; setTimeout(() => s.innerText = 'Kliknij, aby skopiować numer telefonu / SMS', 2500);">
+            <span>Szybki SMS / Telefon</span>
+            <strong>+48 793 370 856</strong>
+            <small>Kliknij, aby skopiować numer telefonu / SMS</small>
           </div>
 
-          <!-- PRAWA KOLUMNA: FORMULARZ -->
+          <div class="method-card">
+            <span>Jak to działa po wysłaniu?</span>
+            <strong>100% konkretów bez zobowiązań</strong>
+            <small>Opisujesz czego potrzebujesz, a my wracamy z pomysłem i wyceną</small>
+          </div>
         </div>
-          <form class="contact-form" action="https://formspree.io/f/mdegyylr" method="POST">
-            <div class="form-group">
-              <label for="name">Twoje imię lub nazwa firmy</label>
-              <input type="text" id="name" name="klient" placeholder="Np. Jan / Nazwa Firmy" required />
-            </div>
-            <div class="form-group">
-              <label for="contact-info">Twój E-mail lub numer telefonu do kontaktu</label>
-              <input type="text" id="contact-info" name="kontakt_zwrotny" placeholder="Np. jan@gmail.com lub 500 600 700" required />
-            </div>
-            <div class="form-group">
-              <label for="package-select">Czego dotyczy zapytanie?</label>
-              <select id="package-select" name="wybrany_pakiet">
-                <option value="Pakiet: Nexol Pro Premium">Pakiet: Nexol Pro Premium (Najpopularniejszy)</option>
-                <option value="Pakiet: Start / Wizytówka">Pakiet: Start / Wizytówka</option>
-                <option value="Pakiet: Redesign / Poprawki">Pakiet: Redesign / Poprawki</option>
-                <option value="Szybka konsultacja / Wycena">Szybka konsultacja / Wycena</option>
-                <option value="Koncept: Nowoczesna wizytówka usługowa">Koncept: Nowoczesna wizytówka usługowa</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Opisz krótko swój pomysł lub cel strony</label>
-              <textarea id="message" name="wiadomosc" rows="4" placeholder="Napisz, czym się zajmujesz i jaką stronę chcesz stworzyć..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
-              Wyślij zgłoszenie do NEXOL →
-            </button>
-          </form>
-        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/mdegyylr" method="POST">
+          <div class="form-group">
+            <label for="name">Twoje imię lub nazwa firmy</label>
+            <input type="text" id="name" name="klient" placeholder="Np. Jan / Nazwa Firmy" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-info">Twój E-mail lub numer telefonu do kontaktu</label>
+            <input type="text" id="contact-info" name="kontakt_zwrotny" placeholder="Np. jan@gmail.com lub 500 600 700" required />
+          </div>
+          <div class="form-group">
+            <label for="package-select">Czego dotyczy zapytanie?</label>
+            <select id="package-select" name="wybrany_pakiet">
+              <option value="Pakiet: Nexol Pro Premium">Pakiet: Nexol Pro Premium (Najpopularniejszy)</option>
+              <option value="Pakiet: Start / Wizytówka">Pakiet: Start / Wizytówka</option>
+              <option value="Pakiet: Redesign / Poprawki">Pakiet: Redesign / Poprawki</option>
+              <option value="Szybka konsultacja / Wycena">Szybka konsultacja / Wycena</option>
+              <option value="Koncept: Nowoczesna wizytówka usługowa">Koncept: Nowoczesna wizytówka usługowa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Opisz krótko swój pomysł lub cel strony</label>
+            <textarea id="message" name="wiadomosc" rows="4" placeholder="Napisz, czym się zajmujesz i jaką stronę chcesz stworzyć..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Wyślij zgłoszenie do NEXOL →
+          </button>
+        </form>
       </div>
-    </section>
+    </div>
+  </section>
 
   <footer>
     <div class="container">
