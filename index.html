@@ -477,36 +477,34 @@
           </div>
 
           <!-- PRAWA KOLUMNA: FORMULARZ -->
-        <form action="https://formspree.io/f/mdegyylr" method="POST" style="background: linear-gradient(145deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.6)); border: 1px solid rgba(56, 189, 248, 0.3); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 20px; height: 100%; box-sizing: border-box;">
-            <div>
-              <label style="display: block; font-size: 14px; margin-bottom: 8px; color: #e2e8f0;">Twoje imię lub nazwa firmy</label>
-              <input type="text" name="name" placeholder="Np. Jan / Nazwa Firmy" required style="width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: rgba(2, 6, 23, 0.6); color: #fff; box-sizing: border-box;">
+        </div>
+          <form class="contact-form" action="https://formspree.io/f/mdegyylr" method="POST">
+            <div class="form-group">
+              <label for="name">Twoje imię lub nazwa firmy</label>
+              <input type="text" id="name" name="klient" placeholder="Np. Jan / Nazwa Firmy" required />
             </div>
-
-            <div>
-              <label style="display: block; font-size: 14px; margin-bottom: 8px; color: #e2e8f0;">Twój E-mail lub numer telefonu do kontaktu</label>
-              <input type="text" name="contact" placeholder="Np. jan@gmail.com lub 500 600 700" required style="width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: rgba(2, 6, 23, 0.6); color: #fff; box-sizing: border-box;">
+            <div class="form-group">
+              <label for="contact-info">Twój E-mail lub numer telefonu do kontaktu</label>
+              <input type="text" id="contact-info" name="kontakt_zwrotny" placeholder="Np. jan@gmail.com lub 500 600 700" required />
             </div>
-
-            <div>
-              <label style="display: block; font-size: 14px; margin-bottom: 8px; color: #e2e8f0;">Czego dotyczy zapytanie?</label>
-              <select name="package" style="width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: #090d16; color: #fff; box-sizing: border-box;">
-                <option value="Nexol Start">Pakiet: Nexol Start</option>
-                <option value="Nexol Pro Premium" selected>Pakiet: Nexol Pro Premium (Najpopularniejszy)</option>
-                <option value="Inny projekt">Inny projekt / wycena indywidualna</option>
+            <div class="form-group">
+              <label for="package-select">Czego dotyczy zapytanie?</label>
+              <select id="package-select" name="wybrany_pakiet">
+                <option value="Pakiet: Nexol Pro Premium">Pakiet: Nexol Pro Premium (Najpopularniejszy)</option>
+                <option value="Pakiet: Start / Wizytówka">Pakiet: Start / Wizytówka</option>
+                <option value="Pakiet: Redesign / Poprawki">Pakiet: Redesign / Poprawki</option>
+                <option value="Szybka konsultacja / Wycena">Szybka konsultacja / Wycena</option>
+                <option value="Koncept: Nowoczesna wizytówka usługowa">Koncept: Nowoczesna wizytówka usługowa</option>
               </select>
             </div>
-
-            <div>
-              <label style="display: block; font-size: 14px; margin-bottom: 8px; color: #e2e8f0;">Opisz krótko swój pomysł lub cel strony</label>
-              <textarea name="message" rows="6" placeholder="Napisz, czym się zajmujesz i jaką stronę chcesz stworzyć..." required style="width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); background: rgba(2, 6, 23, 0.6); color: #fff; box-sizing: border-box; resize: vertical;"></textarea>
+            <div class="form-group">
+              <label for="message">Opisz krótko swój pomysł lub cel strony</label>
+              <textarea id="message" name="wiadomosc" rows="4" placeholder="Napisz, czym się zajmujesz i jaką stronę chcesz stworzyć..." required></textarea>
             </div>
-
-            <button type="submit" style="width: 100%; padding: 14px; border: none; border-radius: 10px; background: linear-gradient(90deg, #38bdf8, #6366f1); color: #fff; font-weight: 600; font-size: 15px; cursor: pointer;">
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
               Wyślij zgłoszenie do NEXOL →
             </button>
           </form>
-
         </div>
       </div>
     </section>
