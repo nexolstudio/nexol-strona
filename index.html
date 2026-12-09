@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NEXOL — Nowoczesne Strony Internetowe i Modernizacje</title>
-  <meta name="description" content="NEXOL — projektowanie i modernizacja stron internetowych nastawionych na realne zapytania, wygodę na telefonie i przejrzysty proces współpracy." />
+  <title>NEXOL — Tworzenie i modernizacja stron internetowych</title>
+  <meta name="description" content="NEXOL — projektujemy i modernizujemy indywidualne strony internetowe, które szybko się ładują, są czytelne i wygodne na telefonie." />
 
-  <meta property="og:title" content="NEXOL — Nowoczesne Strony Internetowe" />
+  <meta property="og:title" content="NEXOL — Nowoczesne strony internetowe i modernizacje" />
   <meta property="og:description" content="Projektujemy nowoczesne, szybkie strony WWW, które porządkują ofertę, dobrze wyglądają na telefonie i ułatwiają kontakt z klientem." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#38bdf8" />
@@ -20,8 +20,8 @@
   <style>
     :root {
       --bg-main: #06080d;
-      --bg-surface: #0c1018;
-      --bg-card: rgba(17, 22, 34, 0.78);
+      --bg-surface: #0b0f18;
+      --bg-card: rgba(16, 21, 33, 0.82);
       --border-subtle: rgba(255, 255, 255, 0.08);
       --border-accent: rgba(56, 189, 248, 0.45);
       --text-main: #f8fafc;
@@ -41,23 +41,24 @@
       line-height: 1.65;
       overflow-x: hidden;
       background-image:
-        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.13), transparent 36%),
-        radial-gradient(circle at 85% 22%, rgba(129, 140, 248, 0.13), transparent 40%),
-        radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.06), transparent 45%);
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.12), transparent 35%),
+        radial-gradient(circle at 88% 20%, rgba(129, 140, 248, 0.12), transparent 38%),
+        radial-gradient(circle at 50% 60%, rgba(56, 189, 248, 0.05), transparent 45%),
+        radial-gradient(circle at 20% 90%, rgba(129, 140, 248, 0.08), transparent 40%);
     }
 
-    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
     .reveal {
       opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(20px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(6, 8, 13, 0.84);
+      background: rgba(6, 8, 13, 0.86);
       backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -66,7 +67,7 @@
 
     .logo {
       display: flex; align-items: center; gap: 10px;
-      font-size: 1.35rem; font-weight: 800; letter-spacing: 0.06em;
+      font-size: 1.3rem; font-weight: 800; letter-spacing: 0.06em;
       color: var(--text-main); text-decoration: none;
     }
 
@@ -77,8 +78,8 @@
       box-shadow: 0 0 22px rgba(56, 189, 248, 0.45);
     }
 
-    nav { display: flex; gap: 22px; flex-wrap: wrap; }
-    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.88rem; font-weight: 500; transition: color 0.2s; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.86rem; font-weight: 500; transition: color 0.2s; }
     nav a:hover { color: var(--text-main); }
 
     .btn {
@@ -99,24 +100,24 @@
     .official-pill {
       display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 999px;
       background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.28);
-      color: var(--accent); font-size: 0.84rem; font-weight: 600; margin-bottom: 24px;
+      color: var(--accent); font-size: 0.83rem; font-weight: 600; margin-bottom: 24px;
     }
     .dot-live { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 10px var(--success); }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 4.8vw, 3.75rem); font-weight: 800; line-height: 1.12;
-      letter-spacing: -0.03em; max-width: 900px; margin: 0 auto 20px;
+      font-size: clamp(2.1rem, 4.8vw, 3.8rem); font-weight: 800; line-height: 1.12;
+      letter-spacing: -0.03em; max-width: 920px; margin: 0 auto 20px;
     }
     .gradient-text {
       background: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #c084fc 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero p { color: var(--text-muted); font-size: clamp(1rem, 2vw, 1.14rem); max-width: 700px; margin: 0 auto 32px; }
+    .hero p { color: var(--text-muted); font-size: clamp(1rem, 2vw, 1.13rem); max-width: 720px; margin: 0 auto 32px; }
     .hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 44px; }
 
     .hero-showcase {
       background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px;
-      padding: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+      padding: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
       text-align: left; backdrop-filter: blur(12px);
     }
     .showcase-item {
@@ -124,69 +125,85 @@
       border: 1px solid rgba(255, 255, 255, 0.05);
     }
     .showcase-item span { display: block; font-size: 0.82rem; color: var(--text-muted); margin-bottom: 4px; }
-    .showcase-item strong { font-size: 1.22rem; color: var(--text-main); }
+    .showcase-item strong { font-size: 1.15rem; color: var(--text-main); }
 
-    section { padding: 72px 0; }
-    .section-head { text-align: center; max-width: 700px; margin: 0 auto 46px; }
+    section { padding: 72px 0; border-top: 1px solid rgba(255, 255, 255, 0.04); }
+    .section-head { text-align: center; max-width: 740px; margin: 0 auto 48px; }
     .section-tag {
-      color: var(--accent); font-size: 0.8rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; display: block;
+      color: var(--accent); font-size: 0.78rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 10px; display: block;
     }
     .section-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.45rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; }
     .section-head p { color: var(--text-muted); font-size: 0.98rem; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
     .info-card {
       background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 20px;
       padding: 26px; transition: transform 0.25s ease, border-color 0.25s ease;
     }
     .info-card:hover { transform: translateY(-4px); border-color: var(--border-accent); }
-    .step-badge {
-      display: inline-grid; place-items: center; min-width: 42px; height: 34px; padding: 0 10px;
-      border-radius: 10px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.25);
-      color: var(--accent); font-size: 0.85rem; font-weight: 800; margin-bottom: 14px;
+    .num-badge {
+      display: inline-grid; place-items: center; min-width: 40px; height: 32px; padding: 0 10px;
+      border-radius: 9px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.26);
+      color: var(--accent); font-size: 0.84rem; font-weight: 800; margin-bottom: 14px;
     }
-    .info-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
-    .info-card p { color: var(--text-muted); font-size: 0.93rem; }
-    .card-meta {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.06);
-      font-size: 0.85rem; color: #cbd5e1;
-    }
-    .card-meta strong { color: var(--accent); }
+    .info-card h3 { font-size: 1.14rem; margin-bottom: 8px; }
+    .info-card p { color: var(--text-muted); font-size: 0.92rem; }
 
-    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
-    .col-7 { grid-column: span 7; }
-    .col-5 { grid-column: span 5; }
-    .bento-icon {
-      width: 42px; height: 42px; border-radius: 12px; background: rgba(56, 189, 248, 0.12);
-      color: var(--accent); display: grid; place-items: center; font-size: 1.15rem; margin-bottom: 14px; font-weight: 700;
+    /* Standard jakosci - 14 punktow */
+    .quality-wrap {
+      background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 24px; padding: 34px;
     }
+    .quality-note {
+      display: inline-block; margin-top: 10px; padding: 8px 14px; border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.2);
+      color: #cbd5e1; font-size: 0.85rem;
+    }
+    .quality-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 26px; list-style: none; margin-top: 26px;
+    }
+    .quality-grid li {
+      padding: 10px 14px; border-radius: 12px; background: rgba(6, 8, 13, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.05); font-size: 0.91rem; color: #e2e8f0;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .quality-grid li::before { content: "✓"; color: var(--success); font-weight: 800; }
 
-    .checklist-box {
-      background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px; padding: 30px;
+    /* Proces 01 - 07 */
+    .process-list { display: flex; flex-direction: column; gap: 18px; }
+    .process-row {
+      background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 20px;
+      padding: 26px; display: grid; grid-template-columns: 74px 1.2fr 1fr; gap: 22px; align-items: start;
+      transition: border-color 0.25s ease;
     }
-    .checklist-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 24px; list-style: none; margin-top: 18px;
+    .process-row:hover { border-color: var(--border-accent); }
+    .process-num {
+      width: 60px; height: 60px; border-radius: 16px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(129, 140, 248, 0.16));
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      display: grid; place-items: center; font-size: 1.25rem; font-weight: 800; color: var(--accent);
     }
-    .checklist-grid li {
-      font-size: 0.92rem; color: #cbd5e1; display: flex; align-items: flex-start; gap: 10px;
+    .process-main h3 { font-size: 1.18rem; margin-bottom: 6px; }
+    .process-main p { color: var(--text-muted); font-size: 0.92rem; }
+    .process-side {
+      background: rgba(6, 8, 13, 0.65); border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 0.87rem;
     }
-    .checklist-grid li::before { content: "✓"; color: var(--success); font-weight: 800; }
+    .process-side div span { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: 2px; }
+    .process-side div p { color: #cbd5e1; margin: 0; }
 
-    .fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .fit-card {
-      background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px; padding: 28px;
+    /* Wspolpraca banner */
+    .collab-banner {
+      margin-top: 24px; background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), rgba(129, 140, 248, 0.09));
+      border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 20px; padding: 26px 30px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
     }
-    .fit-card.good { border-color: rgba(16, 185, 129, 0.35); }
-    .fit-card.bad { border-color: rgba(245, 158, 11, 0.32); }
-    .fit-card h3 { font-size: 1.22rem; margin-bottom: 14px; }
-    .fit-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .fit-list li { font-size: 0.92rem; color: #cbd5e1; display: flex; gap: 10px; align-items: flex-start; }
-    .fit-card.good .fit-list li::before { content: "+"; color: var(--success); font-weight: 800; }
-    .fit-card.bad .fit-list li::before { content: "—"; color: var(--warn); font-weight: 800; }
+    .collab-banner h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .collab-banner p { color: var(--text-muted); font-size: 0.92rem; max-width: 720px; }
 
+    /* Koncepty / Portfolio */
     .concept-card {
       background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px;
       overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
@@ -209,9 +226,43 @@
     .mockup-line-sub { height: 7px; width: 90%; border-radius: 6px; background: rgba(148, 163, 184, 0.35); margin-bottom: 10px; }
     .mockup-pill { display: inline-block; height: 18px; width: 76px; border-radius: 6px; background: linear-gradient(135deg, var(--accent), var(--accent-secondary)); }
     .concept-body { padding: 22px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
-    .concept-body h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .concept-body h3 { font-size: 1.14rem; margin-bottom: 6px; }
     .concept-body p { color: var(--text-muted); font-size: 0.9rem; }
 
+    /* Mini audyt narzedzie */
+    .audit-box {
+      background: var(--bg-card); border: 1px solid var(--border-accent); border-radius: 24px;
+      padding: 34px; max-width: 900px; margin: 0 auto;
+    }
+    .audit-form-row { display: flex; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+    .audit-input {
+      flex: 1; min-width: 240px; padding: 14px 16px; border-radius: 12px;
+      background: rgba(6, 8, 13, 0.88); border: 1px solid var(--border-subtle);
+      color: var(--text-main); font-family: inherit; font-size: 0.95rem; outline: none;
+    }
+    .audit-input:focus { border-color: var(--accent); }
+    .audit-result {
+      display: none; margin-top: 22px; padding: 20px; border-radius: 16px;
+      background: rgba(6, 8, 13, 0.75); border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .audit-result.show { display: block; }
+    .audit-items { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 18px; margin-top: 12px; font-size: 0.9rem; }
+    .audit-items li { color: #cbd5e1; display: flex; gap: 8px; align-items: center; }
+
+    /* Dopasowanie */
+    .fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .fit-card {
+      background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px; padding: 28px;
+    }
+    .fit-card.good { border-color: rgba(16, 185, 129, 0.35); }
+    .fit-card.bad { border-color: rgba(245, 158, 11, 0.32); }
+    .fit-card h3 { font-size: 1.2rem; margin-bottom: 14px; }
+    .fit-list { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .fit-list li { font-size: 0.92rem; color: #cbd5e1; display: flex; gap: 10px; align-items: flex-start; }
+    .fit-card.good .fit-list li::before { content: "✓"; color: var(--success); font-weight: 800; }
+    .fit-card.bad .fit-list li::before { content: "✕"; color: var(--warn); font-weight: 800; }
+
+    /* Pakiety */
     .price-card {
       background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 22px;
       padding: 32px 26px; display: flex; flex-direction: column; justify-content: space-between;
@@ -227,25 +278,27 @@
       background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
       color: #050811; font-size: 0.75rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; text-transform: uppercase;
     }
-    .price-card h3 { font-size: 1.3rem; margin-bottom: 6px; }
+    .price-card h3 { font-size: 1.28rem; margin-bottom: 6px; }
     .price-sub { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; }
-    .price-value { font-size: 1.7rem; font-weight: 800; margin-bottom: 20px; color: var(--text-main); }
+    .price-value { font-size: 1.65rem; font-weight: 800; margin-bottom: 20px; color: var(--text-main); }
     .price-list { list-style: none; margin-bottom: 28px; display: flex; flex-direction: column; gap: 11px; }
-    .price-list li { font-size: 0.92rem; color: #cbd5e1; display: flex; align-items: flex-start; gap: 9px; }
+    .price-list li { font-size: 0.91rem; color: #cbd5e1; display: flex; align-items: flex-start; gap: 9px; }
     .price-list li::before { content: "✓"; color: var(--accent); font-weight: 800; }
 
-    .faq-list { max-width: 840px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
     .faq-item { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; overflow: hidden; }
     .faq-question {
       width: 100%; background: transparent; border: none; color: var(--text-main); padding: 20px 22px;
-      text-align: left; font-family: inherit; font-size: 1rem; font-weight: 600;
+      text-align: left; font-family: inherit; font-size: 0.98rem; font-weight: 600;
       display: flex; justify-content: space-between; align-items: center; cursor: pointer; gap: 16px;
     }
     .faq-icon { color: var(--accent); font-size: 1.3rem; font-weight: 700; transition: transform 0.25s ease; }
     .faq-item.open .faq-icon { transform: rotate(45deg); }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.32s ease, padding 0.32s ease; padding: 0 22px; color: var(--text-muted); font-size: 0.94rem; }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.32s ease, padding 0.32s ease; padding: 0 22px; color: var(--text-muted); font-size: 0.93rem; }
     .faq-item.open .faq-answer { max-height: 260px; padding: 0 22px 20px; }
 
+    /* Kontakt */
     .contact-wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 28px; align-items: start; }
     .contact-methods { display: flex; flex-direction: column; gap: 16px; }
     .method-card {
@@ -268,12 +321,19 @@
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
     .form-note { margin-top: 12px; font-size: 0.82rem; color: var(--text-muted); text-align: center; }
 
-    footer { border-top: 1px solid var(--border-subtle); padding: 34px 0; text-align: center; color: var(--text-muted); font-size: 0.88rem; }
+    /* Stopka */
+    footer { border-top: 1px solid var(--border-subtle); padding: 48px 0 34px; color: var(--text-muted); font-size: 0.88rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 32px; }
+    .footer-col h4 { color: var(--text-main); font-size: 0.95rem; margin-bottom: 12px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-col a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--accent); }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.06); padding-top: 22px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 
-    @media (max-width: 920px) {
+    @media (max-width: 960px) {
       nav { display: none; }
-      .hero-showcase, .grid-2, .grid-3, .checklist-grid, .fit-grid, .contact-wrap { grid-template-columns: 1fr; }
-      .col-7, .col-5 { grid-column: span 12; }
+      .hero-showcase, .grid-2, .grid-3, .quality-grid, .fit-grid, .contact-wrap, .audit-items, .footer-grid { grid-template-columns: 1fr; }
+      .process-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -283,104 +343,331 @@
     <div class="container nav-inner">
       <a href="#" class="logo"><div class="logo-badge">N</div>NEXOL</a>
       <nav>
+        <a href="#zakres">Co otrzymujesz</a>
+        <a href="#standard">Standard jakości</a>
         <a href="#problemy">Problemy</a>
-        <a href="#koncepty">Koncepty</a>
-        <a href="#oferta">Oferta</a>
         <a href="#proces">Proces</a>
-        <a href="#faq">FAQ</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#audyt">Mini audyt</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
-      <a href="#kontakt" class="btn btn-primary btn-sm" onclick="selectOption('Szybka konsultacja / Wycena')">Darmowa wycena</a>
+      <a href="#kontakt" class="btn btn-primary btn-sm" onclick="selectOption('Szybka konsultacja / Wycena')">Porozmawiajmy</a>
     </div>
   </header>
 
-  <section class="hero">
+  <!-- HERO -->
+  <section class="hero" style="border-top: none;">
     <div class="container">
-      <div class="official-pill"><span class="dot-live"></span>NEXOL • Projektowanie i modernizacja stron WWW</div>
-      <h1>Nowoczesne strony internetowe, które <span class="gradient-text">porządkują ofertę</span> i przyciągają klientów</h1>
-      <p>Projektujemy czytelne, szybkie i wygodne na telefonie strony WWW. Zamiast przypadkowych sekcji i chaosu — konkretna struktura, spójny wygląd oraz formularze, które wysyłają zgłoszenia prosto na Gmaila.</p>
+      <div class="official-pill"><span class="dot-live"></span>NEXOL • Projekty zdalne w całej Polsce</div>
+      <h1>Nowoczesne strony internetowe i <span class="gradient-text">modernizacje dla firm</span></h1>
+      <p>Projektujemy indywidualne strony WWW, które szybko się ładują, są czytelne i wygodne na telefonie — tak, żeby klientom łatwiej było się z Tobą skontaktować i wysłać zapytanie prosto na Gmaila.</p>
       <div class="hero-actions">
         <a href="#kontakt" class="btn btn-primary" onclick="selectOption('Pakiet: Nexol Pro Premium')">Porozmawiajmy o Twojej stronie</a>
-        <a href="#koncepty" class="btn btn-secondary">Zobacz przykładowe koncepty</a>
+        <a href="#koncepty" class="btn btn-secondary">Zobacz kierunki projektowe</a>
       </div>
       <div class="hero-showcase">
-        <div class="showcase-item"><span>Widok i użyteczność</span><strong>Telefon • Tablet • PC</strong></div>
-        <div class="showcase-item"><span>Powiadomienia z formularzy</span><strong>Bezpośrednio na Gmaila</strong></div>
-        <div class="showcase-item"><span>Wstępna propozycja i wycena</span><strong>Nawet w kilka godzin</strong></div>
+        <div class="showcase-item"><span>Projekt i responsywność</span><strong>Wygodne na telefonie</strong></div>
+        <div class="showcase-item"><span>Architektura i kod</span><strong>Szybkie i czytelne</strong></div>
+        <div class="showcase-item"><span>Formularze i kontakt</span><strong>Powiadomienia na Gmaila</strong></div>
       </div>
     </div>
   </section>
 
+  <!-- CO OTRZYMUJESZ 01-06 -->
+  <section id="zakres">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Co otrzymujesz</span>
+        <h2>Nie tylko gotową stronę, ale uporządkowany projekt gotowy do rozwoju</h2>
+        <p>Dokładny zakres zależy od projektu, ale współpraca obejmuje zarówno wykonanie lub modernizację strony, jak i techniczne przygotowanie jej do bezpiecznego uruchomienia.</p>
+      </div>
+      <div class="grid-3">
+        <div class="info-card reveal">
+          <div class="num-badge">01</div>
+          <h3>Gotowe rozwiązanie</h3>
+          <p>Strona internetowa, wizytówka firmowa lub rozbudowany landing page zgodny z ustalonym wcześniej zakresem prac.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">02</div>
+          <h3>Responsywny interfejs</h3>
+          <p>Projekt przygotowany do wygodnego działania na smartfonach, tabletach oraz monitorach komputerowych.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">03</div>
+          <h3>Techniczne SEO</h3>
+          <p>Poprawna hierarchia nagłówków, metadane (title, description), czytelna struktura sekcji i indeksowalność treści.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">04</div>
+          <h3>Wydajność</h3>
+          <p>Lekki, zoptymalizowany kod bez zbędnych spowalniaczy, aby strona otwierała się błyskawicznie również na internecie mobilnym.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">05</div>
+          <h3>Podstawy bezpieczeństwa</h3>
+          <p>Walidacja pól formularzy, odpowiednia konfiguracja integracji pocztowej (Formspree / Gmail) oraz ograniczanie typowych błędów.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">06</div>
+          <h3>Możliwość dalszego rozwoju</h3>
+          <p>Kod i struktura przygotowane tak, aby kolejne sekcje, pakiety lub podstrony można było dokładać bez przepisywania całości od zera.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDARD JAKOSCI - CHECKLISTA -->
+  <section id="standard">
+    <div class="container">
+      <div class="quality-wrap reveal">
+        <span class="section-tag">Standard jakości</span>
+        <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px;">Projekt przechodzi więcej niż tylko kontrolę wyglądu</h2>
+        <p style="color: var(--text-muted); font-size: 0.96rem; max-width: 780px;">Przed publikacją sprawdzamy najważniejsze obszary techniczne i użytkowe. Zakres kontroli dopasowujemy do rodzaju strony.</p>
+        <div class="quality-note">Checklistę dobieramy do technologii, funkcji i rzeczywistych potrzeb projektu.</div>
+
+        <ul class="quality-grid">
+          <li>Responsywność na najważniejszych szerokościach ekranu</li>
+          <li>Podstawowa obsługa klawiatury i stany skupienia (focus)</li>
+          <li>Poprawność linków, kotwic i nawigacji</li>
+          <li>Semantyczna struktura nagłówków (H1–H3)</li>
+          <li>Meta title, meta description oraz Open Graph</li>
+          <li>Formularze kontaktowe i walidacja wymaganych pól</li>
+          <li>Test wysyłki zgłoszeń na skrzynkę e-mail / Gmaila</li>
+          <li>Sprawdzenie czytelności i kontrastu tekstów</li>
+          <li>Działanie przycisków wyboru pakietów i kopiowania kontaktu</li>
+          <li>Kontrola kluczowych ścieżek użytkownika na telefonie</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO NEXOL -->
+  <section id="dlaczego">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Dlaczego NEXOL</span>
+        <h2>Nie chodzi tylko o to, żeby strona wyglądała dobrze</h2>
+        <p>Projekt traktujemy jako całość: od struktury informacji i wygody użytkownika po szybkość, formularze i możliwość dalszej rozbudowy.</p>
+      </div>
+      <div class="grid-2">
+        <div class="info-card reveal">
+          <div class="num-badge">01</div>
+          <h3>Kod i przejrzysta architektura</h3>
+          <p>Strona jest budowana w uporządkowany sposób, dzięki czemu łatwo ją aktualizować, rozbudowywać o nowe sekcje lub podpinać pod kolejne narzędzia.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">02</div>
+          <h3>Myślenie biznesowe</h3>
+          <p>Każda sekcja ma konkretne uzasadnienie — ma wyjaśnić ofertę, rozwiać wątpliwości klienta i doprowadzić do wysłania wiadomości.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">03</div>
+          <h3>Techniczne fundamenty</h3>
+          <p>Szybkość ładowania, dopasowanie pod smartfony, poprawne nagłówki i działające formularze są częścią projektu od początku, a nie dodatkiem na koniec.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="num-badge">04</div>
+          <h3>Bezpośrednia współpraca</h3>
+          <p>Rozmawiasz bezpośrednio z osobą, która projektuje, układa treści i wdraża Twoją stronę — bez pośredników i głuchego telefonu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMY KTORE ROZWIAZUJEMY -->
   <section id="problemy">
     <div class="container">
       <div class="section-head reveal">
         <span class="section-tag">Problemy, które rozwiązujemy</span>
-        <h2>Strona ma wspierać Twój biznes, a nie tylko istnieć w sieci</h2>
-        <p>Wiele stron wygląda na przestarzałe, gubi klientów na telefonie albo nie doprowadza do kontaktu. Zaczynamy od tego, co w praktyce nie działa.</p>
+        <h2>Strona powinna usuwać bariery, a nie tworzyć kolejne</h2>
+        <p>Technologia ma wspierać markę. Dlatego projekt zaczynamy od tego, co obecnie blokuje klientów przed kontaktem.</p>
       </div>
       <div class="grid-2">
         <div class="info-card reveal">
-          <div class="step-badge">01</div>
-          <h3>Strona nie przynosi zapytań</h3>
-          <p>Oferta jest rozproszona lub nieczytelna, a odwiedzający nie wie, jaki krok ma zrobić dalej ani jak szybko skontaktować się w sprawie wyceny.</p>
+          <div class="num-badge">01</div>
+          <h3>Strona nie generuje zapytań</h3>
+          <p>Oferta jest nieczytelna, użytkownik nie wie, co zrobić dalej albo najważniejsze informacje giną w przypadkowej strukturze.</p>
         </div>
         <div class="info-card reveal">
-          <div class="step-badge">02</div>
-          <h3>Słaby wygląd i obsługa na telefonie</h3>
-          <p>Większość ruchu trafia dziś ze smartfonów. Za małe przyciski, rozjechane układy i ciężkie formularze zniechęcają klientów już po kilku sekundach.</p>
+          <div class="num-badge">02</div>
+          <h3>Słaba obsługa na smartfonach</h3>
+          <p>Klienci wchodzą z telefonu, ale małe przyciski, nieczytelne bloki i niewygodne formularze sprawiają, że zamykają kartę po kilku sekundach.</p>
         </div>
         <div class="info-card reveal">
-          <div class="step-badge">03</div>
-          <h3>Przestarzały wizerunek marki</h3>
-          <p>Wygląd sprzed kilku lat obniża zaufanie — nawet wtedy, gdy same usługi stoją na wysokim poziomie. Nowoczesny układ od razu buduje porządek i wiarygodność.</p>
+          <div class="num-badge">03</div>
+          <h3>Przestarzały wygląd obniża zaufanie</h3>
+          <p>Nawet świetna usługa traci w oczach odbiorcy, jeśli wizytówka w internecie wygląda na zaniedbaną lub niespójną.</p>
         </div>
         <div class="info-card reveal">
-          <div class="step-badge">04</div>
-          <h3>Brak prostego zbierania zgłoszeń</h3>
-          <p>Klient chce szybko zostawić wiadomość z wybranym zakresem lub kontaktem zwrotnym, a zgłoszenie ma trafiać bezpośrednio na skrzynkę e-mail (np. Gmail).</p>
+          <div class="num-badge">04</div>
+          <h3>Brak prostego zbierania kontaktów</h3>
+          <p>Zamiast zmuszać klienta do szukania maila, dajemy gotowy wybór pakietu i formularz wysyłający wiadomość prosto na Gmaila.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="co-otrzymujesz">
+  <!-- DLA KOGO PRACUJEMY -->
+  <section id="dla-kogo">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-tag">Standard NEXOL</span>
-        <h2>Co otrzymujesz w ramach projektu?</h2>
-        <p>Stawiamy na czytelny układ, płynne działanie i praktyczne elementy, które realnie ułatwiają kontakt.</p>
+        <span class="section-tag">Dla kogo pracujemy</span>
+        <h2>Najlepiej sprawdzamy się tam, gdzie strona ma konkretne zadanie</h2>
+        <p>Nie ograniczamy się do jednej branży — najważniejsze jest to, aby strona jasno prezentowała wartość i ułatwiała kontakt.</p>
       </div>
-      <div class="bento-grid">
-        <div class="info-card col-7 reveal">
-          <div class="bento-icon">✦</div>
-          <h3>Spójny projekt wizualny i czytelna hierarchia</h3>
-          <p>Każda sekcja ma swoje zadanie: od nagłówka, przez problemy i ofertę, aż po jasne wezwanie do działania. Bez ścian tekstu i przypadkowych ozdobników.</p>
+      <div class="grid-3">
+        <div class="info-card reveal">
+          <h3>Firmy usługowe</h3>
+          <p>Strony nastawione na przejrzystą prezentację oferty, zakresu prac i szybkie pozyskiwanie zapytań od klientów.</p>
         </div>
-        <div class="info-card col-5 reveal">
-          <div class="bento-icon">✉</div>
-          <h3>Formularze kierowane na Gmaila</h3>
-          <p>Podpinamy działający formularz zgłoszeniowy (np. przez Formspree), dzięki czemu wiadomości z wyborem pakietu lub opisem celu trafiają od razu na Twoją skrzynkę.</p>
+        <div class="info-card reveal">
+          <h3>Lokalne przedsiębiorstwa</h3>
+          <p>Nowoczesne wizytówki w sieci budujące wiarygodność, zaufanie oraz łatwy kontakt telefoniczny i mailowy.</p>
         </div>
-        <div class="info-card col-5 reveal">
-          <div class="bento-icon">📱</div>
-          <h3>Responsywność na każdym ekranie</h3>
-          <p>Projekt dopasowany do smartfonów, tabletów i komputerów, z wygodnymi polami formularza i czytelną typografią.</p>
+        <div class="info-card reveal">
+          <h3>Marki osobiste i twórcy</h3>
+          <p>Estetyczne strony portfolio i oferty dla osób budujących swoją markę w social mediach i internecie.</p>
         </div>
-        <div class="info-card col-7 reveal">
-          <div class="bento-icon">⚡</div>
-          <h3>Szybkie ładowanie i gotowość do publikacji</h3>
-          <p>Lekka struktura bez zbędnego obciążenia oraz wsparcie przy uruchomieniu strony pod wskazanym adresem.</p>
+        <div class="info-card reveal">
+          <h3>Oferty B2B</h3>
+          <p>Uporządkowane serwisy prezentujące proces współpracy, standard jakości oraz konkretne korzyści dla firm.</p>
+        </div>
+        <div class="info-card reveal">
+          <h3>Istniejące strony do odświeżenia</h3>
+          <p>Modernizacja wyglądu, poprawa wersji mobilnej oraz uporządkowanie formularzy na stronach, które już działają.</p>
+        </div>
+        <div class="info-card reveal">
+          <h3>Kampanie i landing page</h3>
+          <p>Dedykowane strony pod ruch z TikToka, Instagrama lub reklam, nastawione na jeden główny cel — zgłoszenie.</p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- OD POMYSLU DO WDROZENIA - 7 ETAPOW -->
+  <section id="proces">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Od pomysłu do wdrożenia</span>
+        <h2>Wiesz, co dzieje się z projektem na każdym etapie</h2>
+        <p>Proces jest podzielony na konkretne etapy — najpierw ustalamy cel i zakres, później przechodzimy do struktury, wyglądu, wdrożenia i testów.</p>
+      </div>
+
+      <div class="process-list">
+        <div class="process-row reveal">
+          <div class="process-num">01</div>
+          <div class="process-main">
+            <h3>Rozpoznanie problemu i celu</h3>
+            <p>Zaczynamy od zrozumienia Twojej oferty, odbiorców i tego, jaki efekt ma dawać strona (więcej zapytań, lepszy wizerunek, porządek w ofercie).</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Zdefiniowany cel strony i kluczowe wymagania.</p></div>
+            <div><span>Po Twojej stronie</span><p>Przekazujesz krótki opis działalności, cele i materiały, które już masz.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">02</div>
+          <div class="process-main">
+            <h3>Zakres i architektura sekcji</h3>
+            <p>Ustalamy, jakie dokładnie sekcje, pakiety, formularze oraz podstrony wchodzą do projektu i w jakiej kolejności mają się pojawiać.</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Uporządkowany plan struktury strony.</p></div>
+            <div><span>Po Twojej stronie</span><p>Akceptujesz zakres i wskazujesz elementy o najwyższym priorytecie.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">03</div>
+          <div class="process-main">
+            <h3>UX i ścieżki użytkownika</h3>
+            <p>Układamy kolejność informacji tak, aby odwiedzający od razu rozumiał ofertę i wiedział, gdzie kliknąć, by zamówić wycenę.</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Logiczna hierarchia treści i wezwań do działania.</p></div>
+            <div><span>Po Twojej stronie</span><p>Weryfikujesz, czy układ dobrze oddaje sposób działania Twojej firmy.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">04</div>
+          <div class="process-main">
+            <h3>Interfejs i kierunek wizualny</h3>
+            <p>Dobieramy kolorystykę, typografię, karty i akcenty tak, aby design budował profesjonalizm i ułatwiał czytanie, zamiast rozpraszać.</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Spójny kierunek wizualny projektu.</p></div>
+            <div><span>Po Twojej stronie</span><p>Zgłaszasz ewentualne uwagi do stylu przed finalnym dopięciem całości.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">05</div>
+          <div class="process-main">
+            <h3>Development i integracje</h3>
+            <p>Kodujemy stronę, dopasowujemy responsywność, animacje przewijania oraz podpinamy formularze (np. Formspree na Gmaila).</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Działająca wersja strony gotowa do sprawdzenia w przeglądarce.</p></div>
+            <div><span>Po Twojej stronie</span><p>Sprawdzasz podgląd na żywo i przekazujesz uwagi do uzgodnionego zakresu.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">06</div>
+          <div class="process-main">
+            <h3>Testy i kontrola jakości</h3>
+            <p>Weryfikujemy działanie na smartfonach i komputerach, sprawdzamy przyciski wyboru pakietów, linki oraz wysyłkę wiadomości testowych.</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Wersja przygotowana do odbioru i publikacji.</p></div>
+            <div><span>Po Twojej stronie</span><p>Akceptujesz gotową wersję projektu.</p></div>
+          </div>
+        </div>
+
+        <div class="process-row reveal">
+          <div class="process-num">07</div>
+          <div class="process-main">
+            <h3>Wdrożenie i dalszy rozwój</h3>
+            <p>Strona trafia pod docelowy adres w sieci. Jeśli w przyszłości zechcesz dodać kolejne sekcje lub realizacje — rozbudowujemy ją etapami.</p>
+          </div>
+          <div class="process-side">
+            <div><span>Efekt etapu</span><p>Uruchomiona strona gotowa do przyjmowania klientów.</p></div>
+            <div><span>Po Twojej stronie</span><p>Decydujesz, czy zamykamy projekt na publikacji, czy rozwijamy go dalej.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- JAK WYGLADA WSPOLPRACA -->
+      <div class="grid-2" style="margin-top: 32px;">
+        <div class="info-card reveal">
+          <h3>Wycena i warunki przed startem</h3>
+          <p>Koszt, zakres prac oraz orientacyjny czas realizacji ustalamy jasno przed rozpoczęciem — bez niespodzianek w trakcie.</p>
+        </div>
+        <div class="info-card reveal">
+          <h3>Etapowe podejście i porządek w zmianach</h3>
+          <p>Większe strony realizujemy krok po kroku, a dodatkowe pomysły wykraczające poza ustalony zakres omawiamy z wyprzedzeniem.</p>
+        </div>
+      </div>
+
+      <div class="collab-banner reveal">
+        <div>
+          <h3>Nie musisz przygotowywać kompletnej dokumentacji technicznej</h3>
+          <p>Na początek wystarczy krótko opisać, czym się zajmujesz, co obecnie nie działa i jaki efekt chcesz osiągnąć. Resztę uporządkujemy wspólnie przed startem.</p>
+        </div>
+        <a href="#kontakt" class="btn btn-primary" onclick="selectOption('Szybka konsultacja / Wycena')">Opowiedz o projekcie →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONCEPTY / PORTFOLIO -->
   <section id="koncepty">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-tag">Kierunki stylistyczne</span>
+        <span class="section-tag">Kierunki i realizacje</span>
         <h2>Przykładowe koncepty projektowe</h2>
-        <p>Wybierz kierunek, który najlepiej pasuje do Twojej branży — kliknięcie od razu uzupełni zapytanie w formularzu.</p>
+        <p>Zobacz kierunki stylistyczne, w jakich tworzymy strony. Kliknij przycisk przy wybranym stylu, aby od razu dopasować do niego swoje zapytanie.</p>
       </div>
       <div class="grid-3">
         <div class="concept-card reveal">
@@ -389,27 +676,27 @@
             <div class="mockup-bar"><div class="mockup-line-title"></div><div class="mockup-line-sub"></div><div class="mockup-pill"></div></div>
           </div>
           <div class="concept-body">
-            <div><h3>Nowoczesna wizytówka usługowa</h3><p>Przejrzysta prezentacja oferty, korzyści i szybkiego kontaktu dla firm usługowych oraz specjalistów.</p></div>
+            <div><h3>Nowoczesna wizytówka usługowa</h3><p>Czysty układ z naciskiem na szybki kontakt, jasny zakres prac oraz budowanie zaufania od pierwszego ekranu.</p></div>
             <a href="#kontakt" class="btn btn-secondary btn-sm" onclick="selectOption('Koncept: Nowoczesna wizytówka usługowa')">Chcę podobny styl →</a>
           </div>
         </div>
         <div class="concept-card reveal">
           <div class="concept-preview preview-2">
-            <span class="concept-tag">Koncept • Projektowanie i kreatywność</span>
+            <span class="concept-tag">Koncept • Studio / Marka cyfrowa</span>
             <div class="mockup-bar"><div class="mockup-line-title" style="width:55%;"></div><div class="mockup-line-sub" style="width:82%;"></div><div class="mockup-pill"></div></div>
           </div>
           <div class="concept-body">
-            <div><h3>Dark Mode Studio / Portfolio</h3><p>Ciemny motyw z akcentami kolorystycznymi, wyraźną typografią i sekcjami pokazującymi zakres prac.</p></div>
+            <div><h3>Dark Mode Studio / Portfolio</h3><p>Ciemny, wyrazisty motyw z akcentami kolorystycznymi, rozbudowanymi sekcjami procesu i płynnymi przejściami.</p></div>
             <a href="#kontakt" class="btn btn-secondary btn-sm" onclick="selectOption('Koncept: Dark Mode Studio / Portfolio')">Chcę podobny styl →</a>
           </div>
         </div>
         <div class="concept-card reveal">
           <div class="concept-preview preview-3">
-            <span class="concept-tag">Koncept • Kampania / Zgłoszenia</span>
+            <span class="concept-tag">Koncept • Kampania / Sprzedaż</span>
             <div class="mockup-bar"><div class="mockup-line-title" style="width:75%;"></div><div class="mockup-line-sub" style="width:88%;"></div><div class="mockup-pill"></div></div>
           </div>
           <div class="concept-body">
-            <div><h3>Landing Page pod wyceny i kontakt</h3><p>Układ nastawiony na jeden konkretny cel: przeprowadzenie odbiorcy przez ofertę do wysłania zgłoszenia.</p></div>
+            <div><h3>Landing Page pod zamówienia</h3><p>Strona skupiona na jednym głównym celu — przeprowadzeniu klienta przez korzyści, pakiety i wysyłkę zgłoszenia.</p></div>
             <a href="#kontakt" class="btn btn-secondary btn-sm" onclick="selectOption('Koncept: Landing Page pod zamówienia')">Chcę podobny styl →</a>
           </div>
         </div>
@@ -417,24 +704,25 @@
     </div>
   </section>
 
+  <!-- OFERTA / PAKIETY -->
   <section id="oferta">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-tag">Oferta i pakiety</span>
-        <h2>Wybierz zakres dopasowany do etapu projektu</h2>
-        <p>Kliknij wybrany pakiet — formularz na dole automatycznie zaznaczy Twój wybór.</p>
+        <span class="section-tag">Oferta</span>
+        <h2>Wybierz zakres dopasowany do Twoich celów</h2>
+        <p>Kliknij wybrany pakiet — formularz na dole automatycznie uzupełni Twój wybór.</p>
       </div>
       <div class="grid-3">
         <div class="price-card reveal">
           <div>
             <h3>Start / Wizytówka</h3>
-            <p class="price-sub">Dla marki osobistej, freelancerów i prostych usług.</p>
+            <p class="price-sub">Idealna na start dla marki osobistej lub lokalnej usługi.</p>
             <div class="price-value">Wycena indywidualna</div>
             <ul class="price-list">
-              <li>Przejrzysta strona typu One-Page</li>
+              <li>Nowoczesna strona typu One-Page</li>
               <li>Pełne dopasowanie pod telefon i komputer</li>
-              <li>Formularz kontaktowy wysyłający zgłoszenia na e-mail / Gmaila</li>
-              <li>Podpięcie podstawowych danych kontaktowych</li>
+              <li>Działający formularz kontaktowy na Gmaila</li>
+              <li>Podpięcie danych kontaktowych</li>
             </ul>
           </div>
           <a href="#kontakt" class="btn btn-secondary" onclick="selectOption('Pakiet: Start / Wizytówka')">Wybieram Start</a>
@@ -444,14 +732,14 @@
           <span class="popular-tag">Najczęstszy wybór</span>
           <div>
             <h3>Nexol Pro Premium</h3>
-            <p class="price-sub">Rozbudowana strona z pełną strukturą oferty, procesu i FAQ.</p>
+            <p class="price-sub">Rozbudowana strona z pełną strukturą procesu, standardu i oferty.</p>
             <div class="price-value">Wycena indywidualna</div>
             <ul class="price-list">
-              <li>Indywidualny projekt graficzny i rozbudowany układ sekcji</li>
-              <li>Wybór pakietu / konceptu powiązany z formularzem</li>
-              <li>Powiadomienia z formularza trafiające na Gmaila + kontakt SMS/E-mail</li>
-              <li>Płynne animacje przy przewijaniu i dopracowanie detali</li>
-              <li>Wsparcie przy publikacji strony online</li>
+              <li>Indywidualny projekt graficzny w stylu Premium</li>
+              <li>Sekcje procesu, standardu jakości, oferty i FAQ</li>
+              <li>Interaktywny wybór pakietów powiązany z formularzem</li>
+              <li>Powiadomienia z formularza trafiające na Gmaila</li>
+              <li>Wsparcie przy publikacji strony w sieci</li>
             </ul>
           </div>
           <a href="#kontakt" class="btn btn-primary" onclick="selectOption('Pakiet: Nexol Pro Premium')">Wybieram Nexol Pro</a>
@@ -460,13 +748,13 @@
         <div class="price-card reveal">
           <div>
             <h3>Redesign / Poprawki</h3>
-            <p class="price-sub">Dla stron, które wymagają odświeżenia wyglądu lub uporządkowania.</p>
+            <p class="price-sub">Masz już stronę, ale wygląda słabo lub nie działa poprawnie?</p>
             <div class="price-value">Wycena indywidualna</div>
             <ul class="price-list">
-              <li>Modernizacja wyglądu do współczesnych standardów</li>
-              <li>Poprawa czytelności i układu na urządzeniach mobilnych</li>
-              <li>Porządkowanie przycisków akcji i formularzy kontaktowych</li>
-              <li>Zwiększenie przejrzystości oferty</li>
+              <li>Odświeżenie wyglądu do nowoczesnych standardów</li>
+              <li>Naprawa czytelności i układu na telefonach</li>
+              <li>Usprawnienie formularzy i przycisków akcji</li>
+              <li>Uporządkowanie struktury treści</li>
             </ul>
           </div>
           <a href="#kontakt" class="btn btn-secondary" onclick="selectOption('Pakiet: Redesign / Poprawki')">Wybieram Redesign</a>
@@ -475,109 +763,105 @@
     </div>
   </section>
 
-  <section id="proces">
+  <!-- DARMOWY MINI AUDYT -->
+  <section id="audyt">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="section-tag">Od pomysłu do wdrożenia</span>
-        <h2>Jak wygląda współpraca z NEXOL krok po kroku?</h2>
-        <p>Jasny podział na etapy — wiesz, co dzieje się z projektem i czego potrzebujemy po Twojej stronie.</p>
-      </div>
-      <div class="grid-3">
-        <div class="info-card reveal">
-          <div class="step-badge">ETAP 01</div>
-          <h3>Rozpoznanie celu i zakresu</h3>
-          <p>Ustalamy, czym zajmuje się Twoja marka, jaki problem ma rozwiązać strona i jakie sekcje są kluczowe na start.</p>
-          <div class="card-meta"><strong>Po Twojej stronie:</strong> krótki opis potrzeb, przykłady stylu i materiały (jeśli już masz).</div>
+      <div class="audit-box reveal">
+        <span class="section-tag">Darmowy mini audyt</span>
+        <h2 style="font-size: clamp(1.5rem, 3vw, 2.1rem); margin-bottom: 8px;">Sprawdź podstawy swojej obecnej strony</h2>
+        <p style="color: var(--text-muted); font-size: 0.94rem;">Wpisz adres swojej strony WWW, aby wygenerować szybką checklistę podstawowych elementów do poprawy i zamówić bezpłatną ocenę od NEXOL.</p>
+        <div class="audit-form-row">
+          <input type="text" id="audit-url" class="audit-input" placeholder="Np. twojafirma.pl" />
+          <button type="button" class="btn btn-primary" onclick="runMiniAudit()">Sprawdź stronę</button>
         </div>
-        <div class="info-card reveal">
-          <div class="step-badge">ETAP 02</div>
-          <h3>Projekt, układ i wdrożenie</h3>
-          <p>Składamy strukturę, warstwę wizualną, responsywność oraz formularze kontaktowe z podglądem do oceny.</p>
-          <div class="card-meta"><strong>Po Twojej stronie:</strong> konkretne uwagi do układu i treści przed finalnym uruchomieniem.</div>
-        </div>
-        <div class="info-card reveal">
-          <div class="step-badge">ETAP 03</div>
-          <h3>Kontrola i publikacja</h3>
-          <p>Sprawdzamy działanie na telefonie i komputerze, testujemy wysyłkę formularza na Gmaila i oddajemy stronę do publikacji.</p>
-          <div class="card-meta"><strong>Po Twojej stronie:</strong> odbiór gotowego zakresu i decyzja o ewentualnych kolejnych etapach.</div>
+        <div id="audit-result" class="audit-result">
+          <strong id="audit-title" style="color: var(--accent); display: block; margin-bottom: 6px;"></strong>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">Podstawowe obszary, które warto zweryfikować dla tej domeny:</p>
+          <ul class="audit-items">
+            <li>✓ Protokół HTTPS i bezpieczeństwo połączenia</li>
+            <li>✓ Czytelność układu i przycisków na telefonie</li>
+            <li>✓ Czas ładowania pierwszego ekranu (Hero)</li>
+            <li>✓ Widoczność wezwania do działania (CTA)</li>
+            <li>✓ Tagi meta title i meta description</li>
+            <li>✓ Działanie formularza i wysyłki na e-mail</li>
+          </ul>
+          <div style="margin-top: 16px;">
+            <a href="#kontakt" class="btn btn-secondary btn-sm" onclick="prefillAuditRequest()">Wyślij ten adres do bezpłatnej oceny →</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="jakosc-i-zasady">
+  <!-- CZY BEDZIEMY DOBRYM DOPASOWANIEM -->
+  <section id="dopasowanie">
     <div class="container">
-      <div class="checklist-box reveal" style="margin-bottom: 24px;">
-        <span class="section-tag">Kontrola przed publikacją</span>
-        <h2 style="font-size: clamp(1.45rem, 2.8vw, 2rem); margin-bottom: 8px;">Co sprawdzamy przed oddaniem strony?</h2>
-        <p style="color: var(--text-muted); font-size: 0.95rem;">Zakres kontroli dopasowujemy do rodzaju projektu, aby uniknąć oczywistych błędów po uruchomieniu.</p>
-        <ul class="checklist-grid">
-          <li>Czytelność i układ na ekranach mobilnych oraz desktopowych</li>
-          <li>Poprawność działania formularzy i wysyłki na skrzynkę e-mail</li>
-          <li>Działanie przycisków wyboru pakietów, linków i nawigacji</li>
-          <li>Czytelna hierarchia nagłówków i kontrast tekstów</li>
-          <li>Podstawowe tagi meta oraz tytuł strony (SEO)</li>
-          <li>Spójność treści, danych kontaktowych i wezwań do działania</li>
-        </ul>
+      <div class="section-head reveal">
+        <span class="section-tag">Czy będziemy dobrym dopasowaniem?</span>
+        <h2>Nie każdy projekt powinien być realizowany za wszelką cenę</h2>
+        <p>Wolimy jasno określić zasady współpracy przed rozpoczęciem prac. Dzięki temu obie strony wiedzą, czego mogą się spodziewać.</p>
       </div>
-
       <div class="fit-grid">
         <div class="fit-card good reveal">
           <h3>Dobrze się dogadamy, jeśli:</h3>
           <ul class="fit-list">
-            <li>Zależy Ci na stronie dopasowanej do realnego celu firmy lub marki</li>
-            <li>Możemy ustalić zakres i priorytety przed rozpoczęciem prac</li>
-            <li>Ważna jest dla Ciebie przejrzystość oferty i wygoda na telefonie</li>
-            <li>Akceptujesz, że większe zmiany zakresu mogą wpływać na wycenę lub termin</li>
+            <li>Zależy Ci na rozwiązaniu dopasowanym do realnego celu firmy lub marki</li>
+            <li>Możemy ustalić zakres projektu przed rozpoczęciem prac</li>
+            <li>Liczy się dla Ciebie przejrzystość, wygoda na telefonie i jakość wykonania</li>
+            <li>Akceptujesz, że większe zmiany w trakcie mogą wpływać na zakres lub termin</li>
+            <li>Chcesz strony, którą będzie można później łatwo rozwijać</li>
           </ul>
         </div>
         <div class="fit-card bad reveal">
-          <h3>Raczej nie podejmiemy projektu, jeśli:</h3>
+          <h3>Prawdopodobnie nie podejmiemy projektu, jeśli:</h3>
           <ul class="fit-list">
-            <li>Jedynym kryterium jest najniższa możliwa cena kosztem jakości</li>
-            <li>Zakres ma zmieniać się w nieskończoność bez wpływu na ustalenia</li>
-            <li>Projekt ma kopiować czyjąś stronę jeden do jednego</li>
-            <li>Wymagane są nierealne gwarancje konkretnych pozycji w wyszukiwarce</li>
+            <li>Jedynym kryterium wyboru jest najniższa możliwa cena</li>
+            <li>Zakres ma zmieniać się bez ograniczeń bez wpływu na wycenę</li>
+            <li>Projekt ma kopiować stronę innej firmy jeden do jednego</li>
+            <li>Oczekiwane są gwarancje konkretnej pozycji w Google</li>
+            <li>Nie ma możliwości ustalenia podstawowych wymagań przed startem</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- FAQ -->
   <section id="faq">
     <div class="container">
       <div class="section-head reveal">
         <span class="section-tag">FAQ</span>
         <h2>Najczęstsze pytania</h2>
-        <p>Konkretne odpowiedzi przed wysłaniem formularza.</p>
+        <p>Krótkie i konkretne odpowiedzi przed wysłaniem zapytania.</p>
       </div>
       <div class="faq-list reveal">
         <div class="faq-item">
-          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Gdzie trafiają wiadomości wysłane przez formularz na stronie?</span><span class="faq-icon">+</span></button>
-          <div class="faq-answer">Formularz jest skonfigurowany tak, aby przesyłać zgłoszenia bezpośrednio na skrzynkę e-mail (np. Gmaila), razem z imieniem/firmą, kontaktem zwrotnym, wybranym pakietem oraz treścią wiadomości.</div>
+          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Gdzie trafiają wiadomości z formularza kontaktowego?</span><span class="faq-icon">+</span></button>
+          <div class="faq-answer">Formularz jest połączony przez <strong>Formspree</strong> i przesyła każde zgłoszenie bezpośrednio na podpiętą skrzynkę e-mail / Gmaila wraz z danymi klienta, wybranym pakietem oraz treścią wiadomości.</div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Jak wygląda pierwszy krok, gdy chcę zamówić stronę lub wycenę?</span><span class="faq-icon">+</span></button>
-          <div class="faq-answer">Wypełniasz krótki formularz poniżej albo kontaktujesz się przez e-mail lub SMS. Opisujesz w kilku zdaniach swój pomysł lub problem, a my wracamy z propozycją i wyceną.</div>
+          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Jak wygląda pierwszy krok, gdy chcę zamówić stronę?</span><span class="faq-icon">+</span></button>
+          <div class="faq-answer">Wypełniasz krótki formularz na dole strony lub piszesz przez e-mail / SMS. Opowiadasz w kilku zdaniach o swojej marce lub pomyśle, a my wracamy z propozycją i wyceną.</div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Czy strona będzie wygodna na telefonie?</span><span class="faq-icon">+</span></button>
-          <div class="faq-answer">Tak. Układ, przyciski oraz formularze projektujemy tak, aby działały przejrzyście zarówno na smartfonach, jak i na tabletach oraz komputerach.</div>
+          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Czy strona będzie dobrze wyglądać na telefonie?</span><span class="faq-icon">+</span></button>
+          <div class="faq-answer">Tak. Każda strona jest projektowana tak, aby czytelnie i wygodnie wyświetlała się zarówno na smartfonach, jak i na tabletach oraz monitorach komputerowych.</div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Jakie są oficjalne kanały kontaktu z NEXOL?</span><span class="faq-icon">+</span></button>
-          <div class="faq-answer">Oficjalne kanały to e-mail <strong>nexol.studio@gmail.com</strong>, telefon / SMS <strong>+48 793 370 856</strong> oraz formularz kontaktowy umieszczony bezpośrednio na tej stronie.</div>
+          <button type="button" class="faq-question" onclick="toggleFaq(this)"><span>Jak upewnić się, że rozmawiam z oficjalnym NEXOL?</span><span class="faq-icon">+</span></button>
+          <div class="faq-answer">Oficjalne kanały kontaktu to nasz e-mail <strong>nexol.studio@gmail.com</strong>, numer telefonu / SMS <strong>+48 793 370 856</strong> oraz formularz kontaktowy znajdujący się bezpośrednio poniżej.</div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- KONTAKT -->
   <section id="kontakt">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-tag">Kontakt i zamówienia</span>
-        <h2>Porozmawiajmy o Twojej stronie</h2>
-        <p>Wypełnij krótki formularz — zgłoszenie trafi bezpośrednio na Gmaila / skrzynkę kontaktową.</p>
+        <span class="section-tag">Zacznijmy działać</span>
+        <h2>Gotowy na nową stronę?</h2>
+        <p>Opowiedz o swoim pomyśle lub firmie. Wypełnij formularz — powiadomienie trafi bezpośrednio na Gmaila.</p>
       </div>
 
       <div class="contact-wrap reveal">
@@ -595,9 +879,9 @@
           </div>
 
           <div class="method-card">
-            <span>Jak to działa po wysłaniu?</span>
-            <strong>Zgłoszenie trafia na e-mail</strong>
-            <small>Dostajesz wiadomość z danymi i wybranym pakietem, a my wracamy z propozycją oraz wyceną</small>
+            <span>Jak działa formularz obok?</span>
+            <strong>100% konkretów bez zobowiązań</strong>
+            <small>Zgłoszenie z wybranym pakietem trafia przez Formspree prosto na Gmaila, a my wracamy z wyceną</small>
           </div>
         </div>
 
@@ -624,20 +908,48 @@
           </div>
           <div class="form-group">
             <label for="message">Opisz krótko swój pomysł lub cel strony</label>
-            <textarea id="message" name="wiadomosc" rows="4" placeholder="Napisz, czym się zajmujesz, co ma robić strona i kiedy planujesz start..." required></textarea>
+            <textarea id="message" name="wiadomosc" rows="4" placeholder="Napisz, czym się zajmujesz i jaką stronę chcesz stworzyć..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
-            Wyślij zgłoszenie na Gmaila / E-mail →
+            Wyślij zgłoszenie do NEXOL →
           </button>
-          <p class="form-note">Formularz wysyła zgłoszenie przez Formspree bezpośrednio na podłączoną skrzynkę e-mail.</p>
+          <p class="form-note">Zgłoszenia obsługuje Formspree — wiadomość trafia bezpośrednio na skrzynkę Gmail.</p>
         </form>
       </div>
     </div>
   </section>
 
+  <!-- STOPKA -->
   <footer>
     <div class="container">
-      <p>© <strong>NEXOL</strong> — Wszelkie prawa zastrzeżone. Kontakt: <strong>nexol.studio@gmail.com</strong></p>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#" class="logo" style="margin-bottom: 12px;"><div class="logo-badge">N</div>NEXOL</a>
+          <p>Nowoczesne strony internetowe i modernizacje dla firm oraz marek osobistych. Projekty realizowane zdalnie.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="#zakres">Co otrzymujesz</a></li>
+            <li><a href="#standard">Standard jakości</a></li>
+            <li><a href="#proces">Proces współpracy</a></li>
+            <li><a href="#oferta">Oferta i pakiety</a></li>
+            <li><a href="#audyt">Darmowy mini audyt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="mailto:nexol.studio@gmail.com">nexol.studio@gmail.com</a></li>
+            <li><a href="tel:+48793370856">+48 793 370 856</a></li>
+            <li><a href="#kontakt">Formularz wyceny</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <strong>NEXOL</strong> — Wszelkie prawa zastrzeżone.</span>
+        <span>Oficjalna strona internetowa • Formularze z powiadomieniami Gmail</span>
+      </div>
     </div>
   </footer>
 
@@ -649,12 +961,42 @@
         if (select.options[i].value === optionValue) { select.selectedIndex = i; break; }
       }
     }
-    function toggleFaq(button) { button.parentElement.classList.toggle('open'); }
+
+    function toggleFaq(button) {
+      button.parentElement.classList.toggle('open');
+    }
+
+    function runMiniAudit() {
+      const input = document.getElementById('audit-url');
+      const resultBox = document.getElementById('audit-result');
+      const title = document.getElementById('audit-title');
+      const raw = (input.value || '').trim();
+      if (!raw) {
+        input.focus();
+        return;
+      }
+      title.textContent = 'Wstępna lista kontrolna dla: ' + raw;
+      resultBox.classList.add('show');
+    }
+
+    function prefillAuditRequest() {
+      const raw = (document.getElementById('audit-url').value || '').trim();
+      selectOption('Pakiet: Redesign / Poprawki');
+      const msg = document.getElementById('message');
+      if (raw && msg) {
+        msg.value = 'Proszę o bezpłatną ocenę i propozycję modernizacji mojej strony: ' + raw;
+      }
+    }
+
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
+
     document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
   </script>
 </body>
